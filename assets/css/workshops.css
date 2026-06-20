@@ -1,0 +1,9 @@
+/* Workshops Stylesheet */
+.workshops-list { max-width: 900px; margin: 40px auto; padding: 0 32px; }
+.workshop-item { background: #fff; border-radius: 12px; padding: 24px; margin-bottom: 20px; box-shadow: 0 4px 20px rgba(0,0,0,.08); display: flex; gap: 24px; align-items: center; }
+.workshop-date { background: #0d47a1; color: #fff; padding: 12px 16px; border-radius: 8px; text-align: center; min-width: 70px; }
+.workshop-date .day { font-size: 1.8rem; font-weight: 700; }
+.workshop-date .month { font-size: .75rem; text-transform: uppercase; letter-spacing: 1px; }
+.badge { display: inline-block; padding: 4px 12px; border-radius: 20px; font-size: .75rem; font-weight: 600; }
+.badge-online { background: #e8f5e9; color: #2e7d32; }
+.badge-offline { background: #fff3e0; color: #e65100; }
